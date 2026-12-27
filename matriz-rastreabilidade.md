@@ -10,7 +10,7 @@
 | 05 Grafo | knowledge-graph | entidade.md, nos/perfis-oficiais.md | perfis oficiais | sameAs |
 | 06 Monitoramento | monitoring | perguntas-fixas.md, modelos/indicadores.md | artigo de medição | registro |
 | 07 Presença | knowledge-graph | nos/perfis-oficiais.md | perfis dapuraaeo | consistência |
-| 08 Planos | docs/schema | service.jsonld | https://dapura.ia.br/planos/ | preços públicos |
+| 08 Planos | docs/schema | service.jsonld | https://dapura.ia.br/aeo/precos/ | preços públicos |
 | 09 FAQ | schema | faq.jsonld | https://dapura.ia.br/faq/ | igual ao visível |
 | 10 Governança | docs | governanca.md, arquitetura-wikidata.md | — | regras |
 

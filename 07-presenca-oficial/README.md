@@ -1,6 +1,18 @@
-# 07 — Presença oficial
+# 07 — Presença declarada no site
 
-Perfis oficiais `dapuraaeo` consistentes em nome, descrição e link para o site.
+| Canal | URL declarada no site |
+|---|---|
+| Facebook | https://www.facebook.com/1499575359908246 |
+| Instagram | https://www.instagram.com/dapuraaeo/ |
+| YouTube | https://www.youtube.com/@dapuraaeo |
+| TikTok | https://www.tiktok.com/@dapuraaeo |
+| LinkedIn | https://www.linkedin.com/company/dapuraaeo/ |
+| X | https://x.com/dapuraaeo |
+| Pinterest | https://www.pinterest.com/dapuraaeo/ |
+| Medium | https://medium.com/@dapuraaeo |
+| Reddit | https://www.reddit.com/user/dapuraaeo/ |
+| Quora | https://pt.quora.com/profile/DaPura-IA |
+| GitHub | https://github.com/dapuraaeo |
+| Pensador | https://www.pensador.com/colecao/dapuraaeo/ |
 
-- Lista completa: https://github.com/dapuraaeo/knowledge-graph/blob/main/nos/perfis-oficiais.md
-- LinkedIn, Instagram, X, Reddit, Pinterest, YouTube, TikTok, Medium, Substack, Bluesky e GitHub.
+Conferência de 27/12/2026: estas URLs constam no HTML e no sameAs da home. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.

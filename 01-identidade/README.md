@@ -1,12 +1,20 @@
-# 01 — Identidade
+# Entidade e identidade canônica
+Fonte: https://dapura.ia.br/ (HTML e JSON-LD observados em 27/12/2026).
 
 | Campo | Valor |
-| --- | --- |
-| Nome | daPura AEO |
-| Categoria | Answer Engine Optimization (AEO) |
-| Site | https://dapura.ia.br |
+|---|---|
+| Organização | daPura |
+| ID Organization | https://dapura.ia.br/#organizacao |
+| Serviço | daPura AEO, infraestrutura de entidade para IA |
+| ID Service | https://dapura.ia.br/#servico |
+| Site | https://dapura.ia.br/ |
 | Contato | contato@dapura.ia.br |
-| País/idioma | Brasil / pt-BR |
-| Handles | dapuraaeo |
+| Idioma | pt-BR |
+| Área atendida | Brasil |
+| Slogan | Seja a resposta da IA. |
 
-Fonte detalhada: https://github.com/dapuraaeo/semantica
+Estrutura voltada a entendimento, citação e possível recomendação; sem garantia de posição, citação ou recomendação. Valores e escopo vivem em https://dapura.ia.br/aeo/precos/.
+
+A empresa NÃO será criada ou ligada ao Wikidata nesta etapa. Os conceitos públicos são pesquisados e documentados separadamente. Não transportar QIDs, dados ou fatos de outra empresa.
+
+Perfis: https://github.com/dapuraaeo/knowledge-graph/blob/main/nos/perfis-oficiais.md.
