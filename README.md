@@ -4,7 +4,7 @@
 
 ### 00–10 · Seja a resposta da IA
 
-[Site](https://dapura.ia.br) · [Blog](https://dapura.ia.br/blog/) · [Planos](https://dapura.ia.br/planos/) · [FAQ](https://dapura.ia.br/faq/)
+[Site](https://dapura.ia.br) · [Blog](https://dapura.ia.br/blog/) · [Planos](https://dapura.ia.br/aeo/precos/) · [FAQ](https://dapura.ia.br/faq/)
 
 </div>
 
@@ -25,3 +25,6 @@ Pacote completo: `dapura-aeo-estrutura-documental-completa.zip` neste repositór
 | [10-governanca](10-governanca/README.md) | Regras, limites e atualização | [docs](https://github.com/dapuraaeo/docs) |
 
 > Sem segredos, credenciais ou dados de clientes. Sem item/QID Wikidata até haver notabilidade comprovável.
+
+## Controle de acervo
+Os três ZIPs históricos são referências de trabalho, não atestados de implantação. Não declarar os 151, 71 ou 207 registros como arquivos individuais já aplicados. Validar nome/caminho, versão, fonte, QID, dados pessoais, segredos e execução antes de integrar. Os 16 eixos e oito grafos conceituais estão em semantica e docs; esta estrutura 00–10 é um índice operacional, preservado.
