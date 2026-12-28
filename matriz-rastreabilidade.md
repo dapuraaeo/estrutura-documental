@@ -15,3 +15,10 @@
 | 10 Governança | docs | governanca.md, arquitetura-wikidata.md | — | regras |
 
 Templates: .github/ISSUE_TEMPLATE/correcao-documental.md e PULL_REQUEST_TEMPLATE.md. Sem segredos; sem item/marca externa de entidade.
+
+## Complemento 28/12/2026
+- Páginas públicas: https://github.com/dapuraaeo/docs/blob/main/paginas/inventario.csv
+- Eixos/pilares: https://github.com/dapuraaeo/blog/blob/main/pilares/indice.csv
+- Links editoriais: https://github.com/dapuraaeo/knowledge-graph/blob/main/grafos/ligacoes-editoriais.csv
+- Observatório: https://dapura.ia.br/observatorio/
+- Snapshots: https://github.com/dapuraaeo/schema/blob/main/snapshots/manifest.csv

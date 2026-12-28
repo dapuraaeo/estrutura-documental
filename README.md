@@ -28,3 +28,6 @@ Pacote completo: `dapura-aeo-estrutura-documental-completa.zip` neste repositór
 
 ## Controle de acervo
 Os três ZIPs históricos são referências de trabalho, não atestados de implantação. Não declarar os 151, 71 ou 207 registros como arquivos individuais já aplicados. Validar nome/caminho, versão, fonte, QID, dados pessoais, segredos e execução antes de integrar. Os 16 eixos e oito grafos conceituais estão em semantica e docs; esta estrutura 00–10 é um índice operacional, preservado.
+
+## Atualização do site em 28/12/2026
+[Inventário de 32 páginas](https://github.com/dapuraaeo/docs/blob/main/paginas/inventario.csv), [16 pilares](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md), [snapshots JSON-LD](https://github.com/dapuraaeo/schema/tree/main/snapshots) e [Observatório](https://dapura.ia.br/observatorio/). Os ZIPs históricos são preservados; a documentação vigente está nos arquivos versionados.
