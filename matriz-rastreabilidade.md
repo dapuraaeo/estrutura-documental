@@ -22,3 +22,8 @@ Templates: .github/ISSUE_TEMPLATE/correcao-documental.md e PULL_REQUEST_TEMPLATE
 - Links editoriais: https://github.com/dapuraaeo/knowledge-graph/blob/main/grafos/ligacoes-editoriais.csv
 - Observatório: https://dapura.ia.br/observatorio/
 - Snapshots: https://github.com/dapuraaeo/schema/blob/main/snapshots/manifest.csv
+
+## Complemento 29/12/2026
+- Oferta publicada e condições contratuais públicas: https://github.com/dapuraaeo/docs/blob/main/paginas/oferta-publicada.md
+- Cabeçalho fixo verificado: https://github.com/dapuraaeo/docs/blob/main/paginas/home.md
+- Consistência do Service: https://github.com/dapuraaeo/schema/blob/main/mapeamento/consistencia-oferta.md
