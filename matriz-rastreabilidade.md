@@ -44,3 +44,7 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 [Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
 
 [FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.
+
+## R216 — rastreabilidade
+
+[Fontes da revisão](https://github.com/dapuraaeo/docs/tree/main/paginas/evidencias-r216) · [Auditoria parcial QIDs](https://github.com/dapuraaeo/semantica/tree/main/wikidata/auditoria-r216) · [Manifesto de JSON-LD](https://github.com/dapuraaeo/schema/blob/main/snapshots/manifest.csv). A arquitetura permanece referência ao manual editorial; nenhum dado privado, credencial ou métrica de cliente integra o registro público.
