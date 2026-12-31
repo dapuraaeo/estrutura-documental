@@ -27,3 +27,10 @@ Templates: .github/ISSUE_TEMPLATE/correcao-documental.md e PULL_REQUEST_TEMPLATE
 - Oferta publicada e condições contratuais públicas: https://github.com/dapuraaeo/docs/blob/main/paginas/oferta-publicada.md
 - Cabeçalho fixo verificado: https://github.com/dapuraaeo/docs/blob/main/paginas/home.md
 - Consistência do Service: https://github.com/dapuraaeo/schema/blob/main/mapeamento/consistencia-oferta.md
+
+## Complemento 30/12/2026 — versão pública vigente
+- Formulário de diagnóstico: https://github.com/dapuraaeo/docs/blob/main/paginas/aeo__auditoria.md
+- Organização e novo canal Blogger: https://github.com/dapuraaeo/schema/blob/main/organization.jsonld · https://dapuraaeo.blogspot.com/
+- Ordem documental da home e Painel à Vista: https://github.com/dapuraaeo/docs/blob/main/paginas/home.md · https://dapura.ia.br/#painel-a-vista
+- Índice de prontidão declarado distinto de métricas observadas: https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md
+- ZIPs históricos: registros das versões originais; a documentação e snapshots correntes prevalecem.
