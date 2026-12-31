@@ -48,3 +48,9 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 ## R216 — rastreabilidade
 
 [Fontes da revisão](https://github.com/dapuraaeo/docs/tree/main/paginas/evidencias-r216) · [Auditoria parcial QIDs](https://github.com/dapuraaeo/semantica/tree/main/wikidata/auditoria-r216) · [Manifesto de JSON-LD](https://github.com/dapuraaeo/schema/blob/main/snapshots/manifest.csv). A arquitetura permanece referência ao manual editorial; nenhum dado privado, credencial ou métrica de cliente integra o registro público.
+
+## R221 — integração editorial do Blogger
+
+[Rastreabilidade documental do Blogger](04-conteudo-blog/blogger.md).
+
+Canal público complementar, mesma entidade institucional e taxonomia de 16 grupos/41 subgrupos; artigos originais, não cópia do site. [Indicadores de IA e AEO](https://dapuraaeo.blogspot.com/#indicadores) referenciam o Painel à Vista oficial. Sem alterações nos QIDs nem promessa de indexação ou resultados.
