@@ -1,5 +1,8 @@
 # Extensão da estrutura documental: Blogger
 
+## R267 — rastreabilidade vigente
+[Registro técnico R268](https://github.com/dapuraaeo/docs/blob/main/releases/r268-site-blogger.json), [Mapa](https://dapuraaeo.blogspot.com/#mapa-estrategico), [Temas](https://dapuraaeo.blogspot.com/#topicos), [FAQ editorial](https://dapuraaeo.blogspot.com/#faq) (18), [Abrangência](https://dapura.ia.br/abrangencia/). Site central contém 124 FAQs/34 URLs. Os 16/41 e 1.000 temas planejados são preservados; nada altera o acesso ou a estratégia privados.
+
 - Canal publicado: [https://dapuraaeo.blogspot.com/](https://dapuraaeo.blogspot.com/); site institucional: [https://dapura.ia.br/](https://dapura.ia.br/).
 - Seção 04 (conteúdo): [taxonomia 16/41 e manifesto de artigos](https://github.com/dapuraaeo/blog/tree/main/blogger).
 - Seção 02 (semântica): [identidade do canal e regras de relação](https://github.com/dapuraaeo/semantica/blob/main/canais/blogger.md).
